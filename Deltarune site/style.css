@@ -1,0 +1,200 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}/*retire la marge*/
+body{
+    background-color: #1f1950;
+}
+p {
+  font-family: "VT323", monospace;
+}
+.chara{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+}
+.Ralsey{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.Kriss{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.suzie{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.christmas{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.night{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.Kriss:hover{
+    content: url(image/Kris-dark.jpeg);/*content permet d'ajouter du contenu*/ /*url permet de rajouter une image depuis css*/
+}
+.suzie:hover{
+    content: url(image/Susie-dark.jpeg);
+}
+.christmas:hover{
+    content: url(image/Noelle-dark.jpeg);
+}
+.prophecy{
+    white-space: pre-line;/*espace de vide avant le résumé*/
+    color:#ffffff;
+    text-align:center;
+    font-size: 25px;
+}
+.title-1{
+    color:#ffffff;
+    font-size: 30px;
+    padding: 20px;
+}
+.title-2{
+    color: #ffffff;
+    font-size: 30px;
+    padding: 20px;
+}
+.resume{
+    white-space: pre-line;
+    color:#ffffff;
+    font-size: 20px;
+    background-color:#322795;
+    border: 10px solid rgb(68, 81, 184);
+    border-radius: 20px;
+    padding: 20px;
+}
+.fighting{
+    display: flex;
+    align-content: center;
+    background-color:#322795;
+    border: 10px solid rgb(68, 81, 184);
+    border-radius: 20px;
+    padding: 20px;
+}
+.fight{
+    white-space: pre-line;
+    color: #ffffff;
+    font-size: 20px;
+    background-color:#322795;
+    border: 10px solid rgb(68, 81, 184);
+    border-radius: 20px;
+    padding: 20px;
+}
+.play{
+    white-space: pre-line;
+    color: #ffffff;
+    font-size: 30px;
+    padding: 20px;
+}
+.mini-game{
+    color: #ffffff;
+    font-size: 20px;
+    background-color:#322795;
+    border: 10px solid rgb(68, 81, 184);
+    border-radius: 20px;
+}
+.cooking-game{
+    display: flex;
+    align-content: center;
+    padding: 20px;
+}
+.game-2{
+    display: flex;
+    align-content: center;
+    padding: 20px;
+}
+.game-3{
+    display: flex;
+    align-content: center;
+    padding: 20px;
+}
+.title-3{
+    white-space: pre-line;
+    color: #ffffff;
+    font-size: 30px;
+    padding: 20px;
+}
+.secret-b{
+    display: flex;
+    align-content: center;
+}
+.s-b{
+    color: #ffffff;
+    font-size: 20px;
+    padding: 20px;
+}
+.J-img{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.S-img{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.K-img{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.G-img{
+    white-space: pre-line;
+    padding: 20px;
+    align-content: center;
+}
+.j-text{
+    color: #ffffff;
+    font-size: 20px;
+    background-color:#322795;
+    border: 10px solid #322795;
+    border-radius: 20px;
+}
+.s-text{
+    color: #ffffff;
+    font-size: 20px;
+    background-color:#322795;
+    border: 10px solid #322795;
+    border-radius: 20px;
+}
+.k-text{
+    color: #ffffff;
+    font-size: 20px;
+    background-color:#322795;
+    border: 10px solid #322795;
+    border-radius: 20px;
+}
+.g-text{
+    color: #ffffff;
+    font-size: 20px;
+    background-color:#322795;
+    border: 10px solid #322795;
+    border-radius: 20px;
+}
+.final-space{
+    height: 150px;
+    width: 1535px;
+    background-color: #140f3a;
+    display: flex;
+    align-content: center;
+}
+.newsletter{
+    color: #ffffff;
+    font-size: 20px;
+    padding: 20px;
+}
+.trailer{
+    color: #ffffff;
+    font-size: 20px;
+    padding: 50px;
+}
